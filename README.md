@@ -26,3 +26,4 @@ Added dark and light mode support to the site. Also refactored using more idioma
 - Unit-5: [Typography Tokens](./css/tokens/variables.css) with Open Sans and Roboto
 - [Resume](./units/unit-5/resume/index.html) (with [Print CSS](./css/print.css)) & [Contact](./units/unit-5/resume/contact.html)
 - [Unit-6: Motion](./units/unit-6/motion/index.html)
+- [Unit-6: Accessible SVG Icons (Resume)](./units/unit-5/resume/index.html)
