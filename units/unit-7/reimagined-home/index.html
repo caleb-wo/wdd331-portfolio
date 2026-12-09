@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>BYU–Idaho | Unofficial Student Reimagined Homepage</title>
+  <meta name="description" content="Unofficial WDD 331R student reimagining of the public BYU-Idaho homepage featuring university branding and light and dark themes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <script src="../../../js/theme-preference.js"></script>
+  <link rel="stylesheet" href="../../../css/main.css">
+  <link rel="stylesheet" href="reimagined-home.css">
+</head>
+<body class="byui-home">
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true">
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+      <path d="M5 12h14" />
+      <path d="m12 5 7 7-7 7" />
+    </symbol>
+    <symbol id="icon-arrow-left" viewBox="0 0 24 24">
+      <path d="m12 19-7-7 7-7" />
+      <path d="M19 12H5" />
+    </symbol>
+    <symbol id="icon-graduation-cap" viewBox="0 0 24 24">
+      <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+      <path d="M22 10v6" />
+      <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+    </symbol>
+    <symbol id="icon-compass" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10" />
+      <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+    </symbol>
+    <symbol id="icon-users" viewBox="0 0 24 24">
+      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+      <circle cx="9" cy="7" r="4" />
+      <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+      <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+    </symbol>
+    <symbol id="icon-sparkles" viewBox="0 0 24 24">
+      <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3Z" />
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="student-banner no-print" role="note">
+    <div class="container banner-inner">
+      <p>
+        <strong>Student Coursework Notice:</strong> Unofficial WDD 331R homepage redesign created for educational purposes — not the official BYU–Idaho website.
+      </p>
+      <a class="catalog-return" href="../../../index.html">
+        <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <use href="#icon-arrow-left"></use>
+        </svg>
+        Portfolio Catalog
+      </a>
+    </div>
+  </div>
+
+  <header class="byui-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#top" aria-label="BYU-Idaho unofficial homepage top">
+        <img class="brand-logo brand-logo--light" src="assets/byui-logo-blue.png" alt="BYU-Idaho" width="76" height="44" decoding="async">
+        <img class="brand-logo brand-logo--dark" src="assets/byui-logo-white.svg" alt="BYU-Idaho" width="76" height="44" decoding="async">
+      </a>
+
+      <input class="visually-hidden" type="checkbox" id="byui-nav-toggle" aria-controls="byui-primary-nav">
+
+      <nav class="primary-nav" id="byui-primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#mission">About</a></li>
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#campus-life">Student Life</a></li>
+          <li><a href="#costs-aid">Costs &amp; Aid</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary nav-apply" href="#admissions">Apply</a>
+        <details class="theme-menu">
+          <summary class="theme-control">
+            <span class="visually-hidden">Color scheme</span>
+          </summary>
+          <div class="theme-extra" role="group" aria-label="Choose color scheme">
+            <label class="theme-control theme-pick" data-theme-pick="light">
+              <input name="theme-preference" type="radio" value="light">
+              <span aria-hidden="true">☀</span>
+              <span class="visually-hidden">Light</span>
+            </label>
+            <label class="theme-control theme-pick" data-theme-pick="system">
+              <input name="theme-preference" type="radio" value="system" checked>
+              <span aria-hidden="true">⚙</span>
+              <span class="visually-hidden">System default</span>
+            </label>
+            <label class="theme-control theme-pick" data-theme-pick="dark">
+              <input name="theme-preference" type="radio" value="dark">
+              <span aria-hidden="true">☾</span>
+              <span class="visually-hidden">Dark</span>
+            </label>
+          </div>
+        </details>
+        <label class="nav-toggle-btn" for="byui-nav-toggle">
+          <span class="hamburger-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Toggle navigation menu</span>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-band" id="top" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Brigham Young University–Idaho · Rexburg, Idaho</p>
+          <h1 id="hero-heading">Christ-Centered. Student-Focused.</h1>
+          <p class="hero-lead">
+            Build faith, integrity, and career-ready mastery through a teaching-focused university designed to help disciples of Jesus Christ thrive in every season of life.
+          </p>
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#admissions">
+              Apply for Free
+              <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <use href="#icon-arrow-right"></use>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#academics">Explore Majors</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="University highlights">
+          <div class="hero-panel-badge">Fall · Winter · Spring Tracks</div>
+          <dl class="hero-metrics">
+            <div class="metric-item">
+              <dt>Degree Programs</dt>
+              <dd>100+</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Would Choose BYUI Again</dt>
+              <dd>93%</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Application Fee</dt>
+              <dd>$0</dd>
+            </div>
+          </dl>
+          <p class="hero-panel-note">
+            Small classes, personal faculty mentorship, and hands-on learning built for undergraduate success.
+          </p>
+        </aside>
+
+        <nav class="quick-paths" aria-label="Quick paths">
+          <a href="#academics">Explore Majors</a>
+          <a href="#admissions">Admissions</a>
+          <a href="#costs-aid">Costs &amp; Aid</a>
+          <a href="#campus-life">Visit Campus</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="content-band pillars-band" id="mission" aria-labelledby="pillars-heading">
+      <div class="container">
+        <header class="band-header">
+          <p class="eyebrow">Mission &amp; Academics</p>
+          <h2 id="pillars-heading">Education Designed to Take You Further</h2>
+          <p>
+            From weekly devotionals to hands-on project labs, every program balances spiritual growth with rigorous preparation for careers and graduate study.
+          </p>
+        </header>
+
+        <div class="pillar-grid" id="academics">
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <use href="#icon-sparkles"></use>
+              </svg>
+            </div>
+            <h3>Develop Discipleship</h3>
+            <p>
+              Grow in faith, integrity, and Christlike leadership through weekly campus devotionals, service opportunities, and a supportive learning community.
+            </p>
+            <a class="pillar-link" href="#campus-life">
+              Our mission &amp; devotionals
+              <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <use href="#icon-arrow-right"></use>
+              </svg>
+            </a>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <use href="#icon-graduation-cap"></use>
+              </svg>
+            </div>
+            <h3>Teaching-Focused Faculty</h3>
+            <p>
+              Learn directly from professors dedicated to undergraduate mentoring across more than 100 associate and bachelor’s degrees in six colleges.
+            </p>
+            <a class="pillar-link" href="#admissions">
+              Browse degrees &amp; colleges
+              <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <use href="#icon-arrow-right"></use>
+              </svg>
+            </a>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <use href="#icon-compass"></use>
+              </svg>
+            </div>
+            <h3>Hands-On Preparation</h3>
+            <p>
+              We don’t just study how things work—we build them. Gain practical experience through internships, societies, and capstone projects from day one.
+            </p>
+            <a class="pillar-link" href="#campus-life">
+              Student societies &amp; labs
+              <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <use href="#icon-arrow-right"></use>
+              </svg>
+            </a>
+          </article>
+
+          <article class="pillar-card" id="costs-aid">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <use href="#icon-users"></use>
+              </svg>
+            </div>
+            <h3>Affordable &amp; Accessible</h3>
+            <p>
+              Top economic value paired with scholarships for new freshmen and returned missionaries—plus a free application with no essays required.
+            </p>
+            <a class="pillar-link" href="#admissions">
+              Tuition &amp; scholarships
+              <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <use href="#icon-arrow-right"></use>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
+
