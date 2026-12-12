@@ -27,3 +27,4 @@ Added dark and light mode support to the site. Also refactored using more idioma
 - [Resume](./units/unit-5/resume/index.html) (with [Print CSS](./css/print.css)) & [Contact](./units/unit-5/resume/contact.html)
 - [Unit-6: Motion](./units/unit-6/motion/index.html)
 - [Unit-6: Accessible SVG Icons (Resume)](./units/unit-5/resume/index.html)
+- [Unit-7: Reimagined BYU–Idaho Homepage (Unofficial)](./units/unit-7/reimagined-home/index.html)
